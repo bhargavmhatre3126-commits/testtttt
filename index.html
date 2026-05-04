@@ -1,0 +1,13 @@
+<?php
+session_start();
+// To Login
+$_SESSION["user"] = "Admin";
+
+// To Check Session
+if(isset($_SESSION["user"])) {
+    echo "Welcome " . $_SESSION["user"];
+}
+
+// To Logout
+session_destroy();
+?>
